@@ -66,15 +66,6 @@ git push -u origin main
 4. Replace `YOUR-USERNAME` with your GitHub username.
 5. Confirm the repository is public and includes `docker-compose.yml` and `.env.example`.
 
-## Hackathon checks
-
-- Public repository: set visibility to Public on GitHub.
-- Docker: `docker compose up --build` should start the app.
-- Port: app listens on `0.0.0.0:3000`, mapped to host port 3000.
-- No secrets required: app starts with an empty environment.
-- `.env.example`: included with placeholders.
-- Original code: source files are purpose-built for this demo; review and adapt them before submission to ensure they satisfy your event's authorship rules.
-
 ## Important scope / limitations
 
 - This is a functional demo, not an official Election Commission service.
